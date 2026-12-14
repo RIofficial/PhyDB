@@ -1,0 +1,22 @@
+#include <vector>
+#include <queue>
+#include <algorithm>
+#include <cstdint>
+#include <limits>
+#include <cstddef>
+struct Edge{int v, rev; int64_t cap;};
+struct Dinic{
+ std::vector<std::vector<Edge>> g;std::vector<int> level,it;
+ explicit Dinic(int n):g(n),level(n),it(n){}
+ int add(int a,int b,int64_t c){int k=g[a].size();g[a].push_back({b,(int)g[b].size(),c});g[b].push_back({a,k,0});return k;}
+ bool bfs(){std::fill(level.begin(),level.end(),-1);std::queue<int> q;q.push(0);level[0]=0;while(!q.empty()){int a=q.front();q.pop();for(auto &e:g[a])if(e.cap&&level[e.v]<0){level[e.v]=level[a]+1;q.push(e.v);}}return level[1]>=0;}
+ int64_t dfs(int a,int64_t cap){if(a==1)return cap;for(int &i=it[a];i<(int)g[a].size();i++){auto &e=g[a][i];if(e.cap&&level[e.v]==level[a]+1){auto d=dfs(e.v,std::min(cap,e.cap));if(d){e.cap-=d;g[e.v][e.rev].cap+=d;return d;}}}return 0;}
+};
+extern "C" int cut56(int n,int m,const int32_t *u,const int32_t *v,const int64_t *cap,int64_t *flow,uint8_t *side,int64_t *value){
+ try{if(n<2||n>100000||m<0||m>2000000)return -1;Dinic d(n);std::vector<int> pos(m);int64_t sum=0;
+ for(int i=0;i<m;i++){if(u[i]<0||u[i]>=n||v[i]<0||v[i]>=n||u[i]==v[i]||cap[i]<0||cap[i]>(INT64_MAX/4))return -2;if(u[i]==0){if(cap[i]>INT64_MAX/4-sum)return -2;sum+=cap[i];}pos[i]=d.add(u[i],v[i],cap[i]);}
+ int64_t f=0;while(d.bfs()){std::fill(d.it.begin(),d.it.end(),0);while(auto z=d.dfs(0,INT64_MAX/4))f+=z;}
+ for(int i=0;i<m;i++)flow[i]=cap[i]-d.g[u[i]][pos[i]].cap;
+ for(int i=0;i<n;i++)side[i]=d.level[i]>=0;*value=f;return 0;
+ }catch(...){return -3;}
+}

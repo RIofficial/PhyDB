@@ -1,0 +1,6 @@
+comment = 'Transactional PhyDB format-83 evidence using PostgreSQL relations'
+default_version = '1.2'
+module_pathname = '$libdir/phydb_evidence'
+relocatable = false
+schema = 'phydb_evidence'
+requires = 'phydb'

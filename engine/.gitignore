@@ -1,0 +1,10 @@
+/postgresql/*.o
+/postgresql/*.so
+/postgresql/*.bc
+/postgresql/evidence/*.o
+/postgresql/evidence/*.so
+/postgresql/evidence/*.bc
+/postgresql/results/
+/postgresql/regression.diffs
+/postgresql/regression.out
+/integration-logs/

@@ -1,0 +1,19 @@
+#include "core84.h"
+#include "storage83.h"
+#include <algorithm>
+#include <cassert>
+#include <cstring>
+#include <iostream>
+#include <random>
+#include <vector>
+#include <climits>
+#include <unistd.h>
+using I=int64_t;using V=std::vector<I>;
+static p84_span sp(const V&v){return {v.data(),v.size()};}
+struct Q {int n;V o{0},x,f,e,l,h; p84_query view(){return {n,int(x.size()),int(e.size()/4),sp(o),sp(x),sp(f),sp(e),sp(l),sp(h)};}};
+static I brute(const Q&q){V z=q.l;I best=LLONG_MAX;while(true){I cost=0;bool ok=true;for(int i=0;i<q.n;i++)cost+=q.f[q.o[i]+z[i]];for(size_t j=0;j<q.e.size();j+=4){I d=std::abs(q.x[q.o[q.e[j]]+z[q.e[j]]]-q.x[q.o[q.e[j+1]]+z[q.e[j+1]]]);if(d>q.e[j+2]){ok=false;break;}cost+=d*q.e[j+3];}if(ok)best=std::min(best,cost);int i=0;for(;i<q.n;i++){if(z[i]<q.h[i]){++z[i];break;}z[i]=q.l[i];}if(i==q.n)break;}return best==LLONG_MAX?-1:best;}
+int main(){std::mt19937_64 rng(840001);V buf(100000),head(1025);long queries=0,mut=0,accepted=0,bad=0,length=0,capacity=0;for(int t=0;t<800;t++){Q q;q.n=1+rng()%5;for(int i=0;i<q.n;i++){int k=1+rng()%5;I x=-12;for(int j=0;j<k;j++){x+=1+rng()%5;q.x.push_back(x);q.f.push_back(rng()%50);}q.o.push_back(q.x.size());I a=rng()%k,b=rng()%k;q.l.push_back(std::min(a,b));q.h.push_back(std::max(a,b));}for(int i=0;i<q.n;i++)for(int j=i+1;j<q.n;j++)if(rng()%3==0)q.e.insert(q.e.end(),{i,j,I(rng()%14),I(rng()%6)});auto a=q.view();I want=brute(q);for(int flags:{0,2,6}){int u=-1;assert(p84_solve(&a,flags,buf.data(),buf.size(),&u)==0);V p(buf.begin(),buf.begin()+u);assert(p84_check(&a,sp(p))==1);assert(p83_result_header(q.n,p.data(),p.size(),head.data())==0&&head[0]==want);queries++;for(int j=0;j<12;j++){V z=p;size_t i=rng()%z.size();switch(j%4){case 0:z[i]=LLONG_MIN;break;case 1:z[i]=LLONG_MAX;break;case 2:z[i]=I(rng()%100)-20;break;case 3:z.resize(rng()%z.size());break;}int v=p84_check(&a,sp(z));mut++;if(v){accepted++;assert(p83_result_header(q.n,z.data(),z.size(),head.data())==0&&head[0]==want);}}
+ if(want>=0){int u=99;assert(p84_solve(&a,flags,buf.data(),2,&u)!=0&&u==0);capacity++;}}
+ for(int i=0;i<6;i++){auto b=a;p84_span* ss[]={&b.offsets,&b.labels,&b.costs,&b.edges,&b.lower,&b.upper};ss[i]->count+=1;int u=99;assert(p84_solve(&b,0,buf.data(),buf.size(),&u)==-1&&u==0);assert(!p84_check(&b,{buf.data(),2}));length++;}
+ for(int j=0;j<5;j++){Q v=q;switch(j){case 0:v.o[0]=-1;break;case 1:v.x[0]=LLONG_MIN;break;case 2:v.f[0]=-1;break;case 3:v.l[0]=-1;break;case 4:v.h[0]=LLONG_MAX;break;}auto b=v.view();int u=99;assert(p84_solve(&b,6,buf.data(),buf.size(),&u)!=0&&u==0);assert(!p84_check(&b,{buf.data(),2}));bad++;}}
+ char path[]="/tmp/phydb84_XXXXXX";int fd=mkstemp(path);assert(fd>=0);close(fd);void*d=p83_open(path,1,1);assert(d);char root[65],out[65];I ver,stats[7],audit[2];assert(!p83_head(d,&ver,root)&&ver==-1);Q q;q.n=4;q.o={0,3,6,9,12};q.x={0,1,2,0,1,2,0,1,2,0,1,2};q.f={2,0,3,2,0,3,2,0,3,2,0,3};q.e={0,1,2,1,1,2,2,1,2,3,2,1};q.l={0,0,0,0};q.h={2,2,2,2};I rl[]={1,1,1,1},rh[]={1,1,1,1};for(int v=0;v<120;v++){for(I &f:q.f)f++;auto a=q.view();assert(p84_publish(d,root,64,&a,1,{rl,3},{rh,4},1,out,65,stats,7)!=0);assert(p84_publish(d,root,64,&a,1,{rl,4},{rh,4},1,out,64,stats,7)!=0);assert(!p84_publish(d,root,64,&a,1,{rl,4},{rh,4},1,out,65,stats,7));std::memcpy(root,out,65);int u;assert(!p83_result_at(d,root,0,head.data(),head.size(),&u)&&head[0]==4*(v+1));assert(p83_publish(d,"bad",q.n,q.x.size(),q.e.size()/4,q.o.data(),q.x.data(),q.f.data(),q.e.data(),q.l.data(),q.h.data(),1,rl,rh,1,out,stats,0));}assert(!p83_audit(d,root,nullptr,audit)&&audit[0]==120);p83_close(d);unlink(path);std::cout<<"{\"brute\":"<<queries<<",\"proof_mutations\":"<<mut<<",\"accepted_equivalent_mutations\":"<<accepted<<",\"invalid_models\":"<<bad<<",\"length_mismatches\":"<<length<<",\"small_buffer\":"<<capacity<<",\"durable_commits\":120,\"invalid_batch_spans\":240,\"stale_reject\":120}"<<std::endl;}

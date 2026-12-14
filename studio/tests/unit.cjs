@@ -1,0 +1,7 @@
+const test=require('node:test'); const assert=require('node:assert/strict');
+const {validate,dependencies,hex,config}=require('../desktop/db.cjs');
+const model=require('../sample/beam-model.json');
+test('sample uses explicit finite ordered domains',()=>{const [offsets,labels,costs,edges,lo,hi,rl,rh]=validate(model);assert.equal(offsets.at(-1),labels.length);assert.equal(labels.length,costs.length);assert.equal(edges.length,20);assert.equal(lo.length,hi.length);assert.equal(rl.length,rh.length);});
+test('rejects unsupported shapes and ranges',()=>{assert.throws(()=>validate({...model,offsets:[0,8]}));assert.throws(()=>validate({...model,edges:[[1,0,4,1]]}));assert.throws(()=>validate({...model,restrictedLower:[1,2,3]}));assert.throws(()=>validate({...model,costs:model.costs.map(()=>-1)}));});
+test('decodes Format-83 structured references and enforces pin lengths',()=>{const raw=Buffer.alloc(144,4);raw.writeBigInt64LE(17n);raw.writeBigInt64LE(48n,8);assert.equal(dependencies('V',raw).version,'17');assert.equal(dependencies('V',raw).links.length,4);assert.throws(()=>hex('12'));assert.equal(hex('ab'.repeat(32)).length,32);});
+test('connection confidence distinguishes SSL verification',()=>{const p={host:'localhost',port:5432,user:'demo',database:'demo',ssl:'verify-full'};assert.equal(config(p).ssl.rejectUnauthorized,true);assert.equal(config({...p,ssl:'disable'}).ssl,false);assert.throws(()=>config({...p,port:0}));});

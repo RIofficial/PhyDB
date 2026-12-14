@@ -1,0 +1,2794 @@
+{
+  "· Canonical object": [
+    "· 规范对象",
+    "· 正規化オブジェクト"
+  ],
+  "{n} row(s)": [
+    "{n} 行",
+    "{n} 行"
+  ],
+  "{n} rows loaded": [
+    "已加载 {n} 行",
+    "{n} 行を読み込み済み"
+  ],
+  "{n} variables · {m} candidate labels": [
+    "{n} 个变量 · {m} 个候选标签",
+    "変数 {n} 個 · 候補ラベル {m} 個"
+  ],
+  "64 hex characters from an independent source": [
+    "从独立来源取得的 64 位十六进制字符",
+    "独立した信頼元から取得した64桁の16進数"
+  ],
+  "Accepted": [
+    "已通过",
+    "合格"
+  ],
+  "Actual Size": [
+    "恢复原始大小",
+    "実際のサイズ"
+  ],
+  "Add profile": [
+    "添加连接配置",
+    "接続プロファイルを追加"
+  ],
+  "Add query box": [
+    "添加查询范围",
+    "クエリ範囲を追加"
+  ],
+  "Add relationship": [
+    "添加约束关系",
+    "制約関係を追加"
+  ],
+  "affected": [
+    "行受影响",
+    "行に影響"
+  ],
+  "All types": [
+    "全部类型",
+    "すべての種別"
+  ],
+  "Another operation is still running": [
+    "有操作正在运行",
+    "別の操作が実行中です"
+  ],
+  "Append to {root}. The server will reject a stale head.": [
+    "在 {root} 后追加版本。服务端会拒绝已过期的版本头。",
+    "{root} の後にバージョンを追加します。ヘッドが古い場合はサーバーが拒否します。"
+  ],
+  "Apply JSON": [
+    "应用 JSON",
+    "JSON を適用"
+  ],
+  "arguments": [
+    "参数",
+    "引数"
+  ],
+  "Audit retained history": [
+    "审计保留历史",
+    "保持履歴を監査"
+  ],
+  "Awaiting execution": [
+    "等待执行",
+    "実行待ち"
+  ],
+  "backend pid": [
+    "后端 PID",
+    "バックエンド PID"
+  ],
+  "Begin": [
+    "开启事务",
+    "トランザクション開始"
+  ],
+  "Begin Transaction": [
+    "开启事务",
+    "トランザクションを開始"
+  ],
+  "bundle": [
+    "查询包",
+    "クエリバンドル"
+  ],
+  "bytes. Content integrity and mathematical verification are recorded independently.": [
+    "字节。内容完整性与数学认证分别记录。",
+    "バイト。コンテンツ整合性と数学的検証は別々に記録されます。"
+  ],
+  "CA certificate loaded.": [
+    "已加载 CA 证书。",
+    "CA 証明書を読み込みました。"
+  ],
+  "Cancel": [
+    "取消",
+    "キャンセル"
+  ],
+  "Cancel Query": [
+    "取消查询",
+    "クエリをキャンセル"
+  ],
+  "Cancellation requested": [
+    "已请求取消",
+    "キャンセルを要求しました"
+  ],
+  "candidate labels": [
+    "个候选标签",
+    "個の候補ラベル"
+  ],
+  "canonical bytes": [
+    "规范字节数",
+    "正規化バイト数"
+  ],
+  "certificate": [
+    "证书",
+    "証明"
+  ],
+  "Certificate": [
+    "证书",
+    "証明"
+  ],
+  "Close {title}": [
+    "关闭 {title}",
+    "{title} を閉じる"
+  ],
+  "Close connection manager": [
+    "关闭连接管理器",
+    "接続マネージャーを閉じる"
+  ],
+  "codec": [
+    "编码",
+    "コーデック"
+  ],
+  "Codec": [
+    "编码",
+    "コーデック"
+  ],
+  "Collapse output": [
+    "折叠输出",
+    "出力を折りたたむ"
+  ],
+  "Commit": [
+    "提交",
+    "コミット"
+  ],
+  "Commit the first Format-83 version for this model.": [
+    "提交此模型的首个 Format-83 版本。",
+    "このモデルの最初の Format-83 バージョンをコミットします。"
+  ],
+  "Committed evidence root {root}": [
+    "已提交证据根 {root}",
+    "証拠ルート {root} をコミットしました"
+  ],
+  "Compare two verified versions": [
+    "对比两个已认证版本",
+    "検証済みの2バージョンを比較"
+  ],
+  "Compare verified versions": [
+    "对比已认证版本",
+    "検証済みバージョンを比較"
+  ],
+  "Compare versions": [
+    "对比版本",
+    "バージョンを比較"
+  ],
+  "Connect": [
+    "连接",
+    "接続"
+  ],
+  "Connect to PhyDB to solve this model": [
+    "连接 PhyDB 后可求解此模型",
+    "このモデルを求解するには PhyDB に接続してください"
+  ],
+  "Connect…": [
+    "连接…",
+    "接続…"
+  ],
+  "Connecting…": [
+    "连接中…",
+    "接続中…"
+  ],
+  "connection": [
+    "连接",
+    "接続"
+  ],
+  "Connection": [
+    "连接",
+    "接続"
+  ],
+  "Connection and Trust Guide": [
+    "连接与信任指南",
+    "接続と信頼のガイド"
+  ],
+  "Connection Manager": [
+    "连接管理器",
+    "接続マネージャー"
+  ],
+  "Connection name": [
+    "连接名称",
+    "接続名"
+  ],
+  "Connections": [
+    "数据库连接",
+    "接続"
+  ],
+  "Constrained minimum": [
+    "约束最小化",
+    "制約付き最小化"
+  ],
+  "Constraint topology": [
+    "约束拓扑",
+    "制約トポロジー"
+  ],
+  "Constraints": [
+    "约束",
+    "制約"
+  ],
+  "content": [
+    "内容完整性",
+    "コンテンツ整合性"
+  ],
+  "content address": [
+    "内容地址",
+    "コンテンツアドレス"
+  ],
+  "Content address accepted": [
+    "内容地址校验通过",
+    "コンテンツアドレスの検証に合格"
+  ],
+  "Content addresses, canonical bytes and proof dependencies": [
+    "内容地址、规范字节与证明依赖",
+    "コンテンツアドレス・正規化バイト列・証明の依存関係"
+  ],
+  "Copy": [
+    "复制",
+    "コピー"
+  ],
+  "cost": [
+    "代价",
+    "コスト"
+  ],
+  "Cost": [
+    "代价",
+    "コスト"
+  ],
+  "Cost {variable} label {label}": [
+    "{variable} 标签 {label} 的代价",
+    "{variable} のラベル {label} のコスト"
+  ],
+  "Costs": [
+    "代价",
+    "コスト"
+  ],
+  "Credential stored in Windows": [
+    "已保存到系统凭据库",
+    "システムの資格情報ストアに保存済み"
+  ],
+  "Ctrl+N New Query · Ctrl+O Open · Ctrl+S Save · Ctrl+Enter Execute · F5 Refresh · Ctrl+Shift+F Format SQL.": [
+    "Ctrl+N 新建查询 · Ctrl+O 打开 · Ctrl+S 保存 · Ctrl+Enter 执行 · F5 刷新 · Ctrl+Shift+F 格式化 SQL。",
+    "Ctrl+N 新規クエリ · Ctrl+O 開く · Ctrl+S 保存 · Ctrl+Enter 実行 · F5 更新 · Ctrl+Shift+F SQL 整形。"
+  ],
+  "Current mathematical certificate": [
+    "当前数学证书",
+    "現在の数学的証明"
+  ],
+  "Cut": [
+    "剪切",
+    "切り取り"
+  ],
+  "database": [
+    "数据库",
+    "データベース"
+  ],
+  "Database": [
+    "数据库",
+    "データベース"
+  ],
+  "Database Explorer": [
+    "数据库资源管理器",
+    "DB エクスプローラー"
+  ],
+  "Database messages and SQLSTATE details appear here.": [
+    "此处显示数据库消息与 SQLSTATE。",
+    "データベースのメッセージと SQLSTATE の詳細が表示されます。"
+  ],
+  "decoded bytes": [
+    "解码字节",
+    "デコード済みバイト"
+  ],
+  "Decoded preview:": [
+    "解码预览：",
+    "デコード済みプレビュー："
+  ],
+  "Disable": [
+    "禁用",
+    "無効"
+  ],
+  "Disconnect": [
+    "断开连接",
+    "切断"
+  ],
+  "disconnected": [
+    "未连接",
+    "未接続"
+  ],
+  "Disconnected": [
+    "未连接",
+    "未接続"
+  ],
+  "domain": [
+    "物理域",
+    "領域"
+  ],
+  "Drag nodes to arrange the graph. Select a node or relationship to inspect it.": [
+    "拖动节点调整布局。选择节点或边可查看属性。",
+    "ノードをドラッグして配置を調整できます。ノードや辺を選択すると詳細が表示されます。"
+  ],
+  "earliest": [
+    "保留边界",
+    "保持境界"
+  ],
+  "Earliest retained version": [
+    "最早保留版本",
+    "最古の保持バージョン"
+  ],
+  "Edit": [
+    "编辑",
+    "編集"
+  ],
+  "Edit constraints": [
+    "编辑约束",
+    "制約を編集"
+  ],
+  "Edit variable counts, labels, query boxes and model metadata.": [
+    "修改变量、标签、查询范围和模型属性。",
+    "変数・ラベル・クエリ範囲・モデル属性を編集します。"
+  ],
+  "elapsed": [
+    "耗时（ms）",
+    "所要時間（ms）"
+  ],
+  "elapsed ms": [
+    "耗时（ms）",
+    "所要時間（ms）"
+  ],
+  "Enter SQL": [
+    "输入 SQL",
+    "SQL を入力"
+  ],
+  "evidence": [
+    "证据扩展",
+    "証拠拡張"
+  ],
+  "Evidence": [
+    "证据",
+    "証拠"
+  ],
+  "Evidence catalog:": [
+    "证据目录：",
+    "証拠カタログ："
+  ],
+  "evidence format": [
+    "证据格式",
+    "証拠フォーマット"
+  ],
+  "Evidence model UUID": [
+    "证据模型 UUID",
+    "証拠モデルの UUID"
+  ],
+  "Evidence Objects": [
+    "证据对象",
+    "証拠オブジェクト"
+  ],
+  "Evidence type": [
+    "证据类型",
+    "証拠の種別"
+  ],
+  "Execute": [
+    "执行",
+    "実行"
+  ],
+  "Execute a model to obtain a mathematical certificate. Publish to commit a Format-83 version. Keep trusted heads, retention boundaries, and signers independently. Version History reads, compares and audits committed evidence.": [
+    "执行模型取得数学证书，发布后将 Format-83 证据提交到数据库。独立保存可信头、保留边界和签名者信息。可在版本历史中读取、对比并审计已提交的证据。",
+    "モデルを実行して数学的証明を取得し、公開して Format-83 の証拠をデータベースにコミットします。信頼済みヘッド・保持境界・署名者は独立して管理してください。バージョン履歴から公開済みの証拠を読み取り、比較、監査できます。"
+  ],
+  "Execute a physical query to show its selected ranks.": [
+    "执行物理查询后查看选中的标签序位。",
+    "物理クエリを実行すると、選択されたランクが表示されます。"
+  ],
+  "Execute SQL": [
+    "执行 SQL",
+    "SQL を実行"
+  ],
+  "Execute SQL to populate the result table.": [
+    "执行 SQL 后查看结果。",
+    "SQL を実行すると結果が表示されます。"
+  ],
+  "Execute SQL?": [
+    "执行 SQL？",
+    "SQL を実行しますか？"
+  ],
+  "Execution": [
+    "求解",
+    "実行"
+  ],
+  "Execution Plan": [
+    "执行计划",
+    "実行計画"
+  ],
+  "Exit": [
+    "退出",
+    "終了"
+  ],
+  "Explain": [
+    "执行计划",
+    "実行計画"
+  ],
+  "Explain Analyze": [
+    "执行并分析",
+    "実行して分析"
+  ],
+  "Explain SQL": [
+    "获取 SQL 执行计划",
+    "SQL の実行計画を取得"
+  ],
+  "Export certificate": [
+    "导出证书",
+    "証明をエクスポート"
+  ],
+  "Export hex preview": [
+    "导出十六进制预览",
+    "16進プレビューをエクスポート"
+  ],
+  "Extension": [
+    "扩展",
+    "拡張機能"
+  ],
+  "Extensions": [
+    "扩展",
+    "拡張機能"
+  ],
+  "Fetch result page": [
+    "加载结果页",
+    "結果ページを読み込む"
+  ],
+  "Field": [
+    "字段",
+    "項目"
+  ],
+  "File": [
+    "文件",
+    "ファイル"
+  ],
+  "Filter database objects": [
+    "筛选数据库对象",
+    "データベースオブジェクトを絞り込む"
+  ],
+  "Filter objects": [
+    "筛选对象",
+    "オブジェクトを絞り込む"
+  ],
+  "Find version": [
+    "查找版本",
+    "バージョンを検索"
+  ],
+  "Finite ordered domains and inclusive rank bounds": [
+    "有限有序域与闭区间序位边界",
+    "有限順序領域と両端を含むランク範囲"
+  ],
+  "First": [
+    "第一版",
+    "比較元"
+  ],
+  "First comparison root": [
+    "第一个对比根",
+    "比較元のルート"
+  ],
+  "First root": [
+    "第一个根",
+    "比較元ルート"
+  ],
+  "For WSL2, use the forwarded localhost port or private WSL address.": [
+    "WSL2 可使用本机转发端口或 WSL 专用地址。",
+    "WSL2 では転送済みのローカルポートか WSL のプライベートアドレスを使用できます。"
+  ],
+  "Format": [
+    "格式化",
+    "整形"
+  ],
+  "Format SQL": [
+    "格式化 SQL",
+    "SQL を整形"
+  ],
+  "Format-83": [
+    "Format-83",
+    "Format-83"
+  ],
+  "from": [
+    "起点",
+    "始点"
+  ],
+  "From": [
+    "起点",
+    "始点"
+  ],
+  "Function": [
+    "函数",
+    "関数"
+  ],
+  "Functions": [
+    "函数",
+    "関数"
+  ],
+  "Genesis": [
+    "初始版本",
+    "初期バージョン"
+  ],
+  "Global": [
+    "全域",
+    "全域"
+  ],
+  "hash": [
+    "哈希",
+    "ハッシュ"
+  ],
+  "Help": [
+    "帮助",
+    "ヘルプ"
+  ],
+  "Higher cost": [
+    "较高代价",
+    "高コスト"
+  ],
+  "Historical query index": [
+    "历史查询索引",
+    "履歴クエリのインデックス"
+  ],
+  "history": [
+    "历史链",
+    "履歴チェーン"
+  ],
+  "Host": [
+    "主机",
+    "ホスト"
+  ],
+  "Idle": [
+    "空闲",
+    "アイドル"
+  ],
+  "In transaction": [
+    "事务进行中",
+    "トランザクション実行中"
+  ],
+  "Infeasible": [
+    "不可行",
+    "実行可能解なし"
+  ],
+  "Inspect evidence": [
+    "检查证据",
+    "証拠を確認"
+  ],
+  "Inspect query bundle": [
+    "检查查询包",
+    "クエリバンドルを確認"
+  ],
+  "Inspector": [
+    "属性检查器",
+    "インスペクター"
+  ],
+  "int64 words": [
+    "个 int64 字",
+    "個の int64 要素"
+  ],
+  "JSON array, e.g. [42]": [
+    "JSON 数组，例如 [42]",
+    "JSON 配列（例：[42]）"
+  ],
+  "Keyboard shortcuts": [
+    "快捷键",
+    "キーボードショートカット"
+  ],
+  "Kind": [
+    "类型",
+    "種別"
+  ],
+  "Label": [
+    "标签",
+    "ラベル"
+  ],
+  "Language": [
+    "界面语言",
+    "表示言語"
+  ],
+  "Light mode": [
+    "浅色模式",
+    "ライトモード"
+  ],
+  "Linear Format-83 version history": [
+    "按顺序记录的 Format-83 版本",
+    "Format-83 の線形バージョン履歴"
+  ],
+  "Load": [
+    "加载",
+    "読み込む"
+  ],
+  "Load CA certificate": [
+    "加载 CA 证书",
+    "CA 証明書を読み込む"
+  ],
+  "Load certificate": [
+    "加载证书",
+    "証明書を読み込む"
+  ],
+  "Load more rows": [
+    "加载更多行",
+    "追加の行を読み込む"
+  ],
+  "Local cost": [
+    "局部代价",
+    "局所コスト"
+  ],
+  "Locks": [
+    "锁",
+    "ロック"
+  ],
+  "lower": [
+    "下限",
+    "下限"
+  ],
+  "Lower cost": [
+    "较低代价",
+    "低コスト"
+  ],
+  "Lower rank": [
+    "序位下限",
+    "ランク下限"
+  ],
+  "Mathematical certificate": [
+    "数学证书",
+    "数学的証明"
+  ],
+  "mathematics": [
+    "数学认证",
+    "数学的検証"
+  ],
+  "maximum difference": [
+    "最大差值",
+    "最大差分"
+  ],
+  "Maximum difference": [
+    "最大差值",
+    "最大差分"
+  ],
+  "measurement": [
+    "测量真实性",
+    "測定の真正性"
+  ],
+  "Messages": [
+    "消息",
+    "メッセージ"
+  ],
+  "model": [
+    "模型",
+    "モデル"
+  ],
+  "Model": [
+    "模型",
+    "モデル"
+  ],
+  "model id": [
+    "模型 ID",
+    "モデル ID"
+  ],
+  "Model JSON": [
+    "模型 JSON",
+    "モデル JSON"
+  ],
+  "Model name": [
+    "模型名称",
+    "モデル名"
+  ],
+  "Model UUID": [
+    "模型 UUID",
+    "モデル UUID"
+  ],
+  "name": [
+    "名称",
+    "名前"
+  ],
+  "Nested query boxes": [
+    "嵌套查询范围",
+    "入れ子のクエリ範囲"
+  ],
+  "New connection": [
+    "新建连接",
+    "新規接続"
+  ],
+  "New Model": [
+    "新建模型",
+    "モデルを新規作成"
+  ],
+  "New physical model": [
+    "新建物理模型",
+    "物理モデルを新規作成"
+  ],
+  "New profile": [
+    "新建配置",
+    "新規プロファイル"
+  ],
+  "New Query": [
+    "新建查询",
+    "新規クエリ"
+  ],
+  "New SQL tab": [
+    "新建 SQL 标签页",
+    "SQL タブを追加"
+  ],
+  "Next page": [
+    "下一页",
+    "次のページ"
+  ],
+  "Night mode": [
+    "夜间模式",
+    "ナイトモード"
+  ],
+  "No active query": [
+    "无活动查询",
+    "実行中のクエリはありません"
+  ],
+  "No signer supplied": [
+    "未提供签名者",
+    "署名者が指定されていません"
+  ],
+  "No visible versions match this model and filter.": [
+    "未找到符合筛选条件的版本。",
+    "絞り込み条件に一致するバージョンはありません。"
+  ],
+  "Node": [
+    "节点",
+    "ノード"
+  ],
+  "Not loaded": [
+    "未加载",
+    "未読み込み"
+  ],
+  "Not verified": [
+    "未认证",
+    "未検証"
+  ],
+  "objective": [
+    "目标值",
+    "目的値"
+  ],
+  "Objective": [
+    "目标值",
+    "目的値"
+  ],
+  "Open a connection": [
+    "建立连接",
+    "接続を開く"
+  ],
+  "Open a SQL file, start a query, or open a physical model.": [
+    "打开 SQL 文件、新建查询，或打开物理模型。",
+    "SQL ファイルを開くか、クエリを新規作成するか、物理モデルを開きます。"
+  ],
+  "Open Format-83 Golden Sample": [
+    "打开 Format-83 回归示例",
+    "Format-83 の回帰テストサンプルを開く"
+  ],
+  "Open sample workspace": [
+    "打开示例工作区",
+    "サンプルワークスペースを開く"
+  ],
+  "Open Sample Workspace": [
+    "打开示例工作区",
+    "サンプルを開く"
+  ],
+  "Open SQL / Model": [
+    "打开 SQL 或模型",
+    "SQL またはモデルを開く"
+  ],
+  "Open workspace file": [
+    "打开工作区文件",
+    "ワークスペースファイルを開く"
+  ],
+  "operation": [
+    "操作",
+    "操作"
+  ],
+  "Ordered domain": [
+    "有序域",
+    "順序領域"
+  ],
+  "Ordered finite domain": [
+    "有限有序域",
+    "有限順序領域"
+  ],
+  "Output": [
+    "输出",
+    "出力"
+  ],
+  "Outside certificate scope": [
+    "超出证书覆盖范围",
+    "証明の対象外"
+  ],
+  "packet kind": [
+    "证书包类型",
+    "証明パケットの種別"
+  ],
+  "Packet returned by the connected PhyDB solver": [
+    "由当前连接的 PhyDB 求解器返回的证书包",
+    "接続先の PhyDB ソルバーが返した証明パケット"
+  ],
+  "Pairwise constraints": [
+    "成对约束",
+    "ペア制約"
+  ],
+  "Parameters": [
+    "参数",
+    "パラメーター"
+  ],
+  "parent": [
+    "父版本",
+    "親バージョン"
+  ],
+  "Parent": [
+    "父版本",
+    "親バージョン"
+  ],
+  "Password": [
+    "密码",
+    "パスワード"
+  ],
+  "Paste": [
+    "粘贴",
+    "貼り付け"
+  ],
+  "PhyDB computation extension available": [
+    "PhyDB 计算扩展可用",
+    "PhyDB 計算拡張を利用可能"
+  ],
+  "PhyDB returned {n} certificate(s)": [
+    "PhyDB 返回了 {n} 份证书",
+    "PhyDB が {n} 件の証明を返しました"
+  ],
+  "PhyDB Studio Guide": [
+    "PhyDB Studio 指南",
+    "PhyDB Studio ガイド"
+  ],
+  "Physical": [
+    "物理计算",
+    "物理計算"
+  ],
+  "Physical cost matrix": [
+    "物理代价矩阵",
+    "物理コスト行列"
+  ],
+  "Physical execution": [
+    "物理求解",
+    "物理クエリ実行"
+  ],
+  "Physical model": [
+    "物理模型",
+    "物理モデル"
+  ],
+  "Physical model tabs": [
+    "物理模型标签页",
+    "物理モデルのタブ"
+  ],
+  "Physical Models": [
+    "物理模型",
+    "物理モデル"
+  ],
+  "Pin selected root": [
+    "保存所选可信根",
+    "選択したルートを固定"
+  ],
+  "Port": [
+    "端口",
+    "ポート"
+  ],
+  "Previous": [
+    "上一页",
+    "前のページ"
+  ],
+  "Profiles": [
+    "连接配置",
+    "接続プロファイル"
+  ],
+  "Publish": [
+    "发布",
+    "公開"
+  ],
+  "Publish and verify": [
+    "发布与认证",
+    "公開と検証"
+  ],
+  "Publish evidence version?": [
+    "发布证据版本？",
+    "証拠のバージョンを公開しますか？"
+  ],
+  "Publish physical evidence": [
+    "发布物理证据",
+    "物理証拠を公開"
+  ],
+  "Publish version": [
+    "发布版本",
+    "バージョンを公開"
+  ],
+  "Publish Version": [
+    "发布版本",
+    "バージョンを公開"
+  ],
+  "Query": [
+    "查询",
+    "クエリ"
+  ],
+  "Query history": [
+    "查询历史",
+    "クエリ履歴"
+  ],
+  "Query History": [
+    "查询历史",
+    "クエリ履歴"
+  ],
+  "query index": [
+    "查询索引",
+    "クエリのインデックス"
+  ],
+  "Query index": [
+    "查询索引",
+    "クエリのインデックス"
+  ],
+  "Read database catalog": [
+    "读取数据库目录",
+    "データベースカタログを読み込む"
+  ],
+  "Read objects": [
+    "读取对象",
+    "オブジェクトを読み込む"
+  ],
+  "Read versions": [
+    "读取版本",
+    "バージョンを読み込む"
+  ],
+  "Redo": [
+    "重做",
+    "やり直す"
+  ],
+  "Refresh": [
+    "刷新",
+    "更新"
+  ],
+  "Refresh catalog": [
+    "刷新目录",
+    "カタログを更新"
+  ],
+  "Refresh Catalog": [
+    "刷新目录",
+    "カタログを更新"
+  ],
+  "Refresh models": [
+    "刷新模型",
+    "モデルを更新"
+  ],
+  "Refresh monitor": [
+    "刷新监视器",
+    "モニターを更新"
+  ],
+  "Rejected": [
+    "已拒绝",
+    "不合格"
+  ],
+  "Relations": [
+    "关系",
+    "リレーション"
+  ],
+  "Relationship": [
+    "约束关系",
+    "制約関係"
+  ],
+  "Remember password with system protection": [
+    "使用系统凭据库保存密码",
+    "システムの資格情報ストアにパスワードを保存"
+  ],
+  "Require encryption": [
+    "要求加密",
+    "暗号化を必須にする"
+  ],
+  "Restricted": [
+    "受限查询",
+    "制限付き"
+  ],
+  "Result set": [
+    "结果集",
+    "結果セット"
+  ],
+  "Results": [
+    "结果",
+    "結果"
+  ],
+  "Retained history": [
+    "保留历史",
+    "保持履歴"
+  ],
+  "Rollback": [
+    "回滚",
+    "ロールバック"
+  ],
+  "root": [
+    "根",
+    "ルート"
+  ],
+  "rows loaded": [
+    "行已加载",
+    "行を読み込み済み"
+  ],
+  "rows loaded ·": [
+    "行已加载 ·",
+    "行を読み込み済み ·"
+  ],
+  "Run": [
+    "运行",
+    "実行"
+  ],
+  "Run EXPLAIN ANALYZE?": [
+    "执行 EXPLAIN ANALYZE？",
+    "EXPLAIN ANALYZE を実行しますか？"
+  ],
+  "Sample Workspace": [
+    "示例工作区",
+    "サンプルワークスペース"
+  ],
+  "Save Active": [
+    "保存当前项",
+    "現在の項目を保存"
+  ],
+  "Save workspace file": [
+    "保存工作区文件",
+    "ワークスペースファイルを保存"
+  ],
+  "schema": [
+    "模式",
+    "スキーマ"
+  ],
+  "Scope limited to this version": [
+    "认证范围为所选版本",
+    "検証範囲はこのバージョンのみ"
+  ],
+  "Second": [
+    "第二版",
+    "比較先"
+  ],
+  "Second comparison root": [
+    "第二个对比根",
+    "比較先のルート"
+  ],
+  "Second root": [
+    "第二个根",
+    "比較先ルート"
+  ],
+  "Select a model or enter its UUID to load evidence.": [
+    "选择模型或输入模型 UUID 后加载证据。",
+    "モデルを選択するか、モデルの UUID を入力して証拠を読み込みます。"
+  ],
+  "Select All": [
+    "全选",
+    "すべて選択"
+  ],
+  "Selected by witness": [
+    "由见证选中",
+    "証人によって選択"
+  ],
+  "Selected rank": [
+    "选中序位",
+    "選択ランク"
+  ],
+  "Selected version": [
+    "所选版本",
+    "選択したバージョン"
+  ],
+  "Selected witness": [
+    "选中的见证",
+    "選択された証人"
+  ],
+  "server": [
+    "服务端",
+    "サーバー"
+  ],
+  "Server packet available": [
+    "已收到服务端证书包",
+    "サーバーの証明パケットを受信済み"
+  ],
+  "Sessions": [
+    "会话",
+    "セッション"
+  ],
+  "Shared": [
+    "共享",
+    "共有"
+  ],
+  "Show active workspace": [
+    "查看当前工作区",
+    "現在のワークスペースを表示"
+  ],
+  "signature": [
+    "签名",
+    "署名"
+  ],
+  "Solve model": [
+    "求解模型",
+    "モデルを求解"
+  ],
+  "Solve Model": [
+    "求解模型",
+    "モデルを求解"
+  ],
+  "Solve physical model": [
+    "求解物理模型",
+    "物理モデルを求解"
+  ],
+  "Solve the model to inspect and verify its certificate.": [
+    "求解模型后查看并验证证书。",
+    "モデルを求解すると証明の参照と検証を行えます。"
+  ],
+  "Some catalog and object inspection actions require database grants. Hashes verify committed bytes; measurements require independent provenance.": [
+    "检查部分目录和对象需要数据库授权。哈希校验覆盖已提交的字节，测量来源须独立核实。",
+    "一部のカタログやオブジェクトの参照にはデータベース権限が必要です。ハッシュで検証できるのはコミット済みのバイト列です。測定の出所は別途確認してください。"
+  ],
+  "SQL and physical models": [
+    "SQL 与物理模型",
+    "SQL と物理モデル"
+  ],
+  "SQL parameters": [
+    "SQL 参数",
+    "SQL パラメーター"
+  ],
+  "SQL parameters must be a JSON array": [
+    "SQL 参数必须为 JSON 数组",
+    "SQL パラメーターは JSON 配列で指定してください"
+  ],
+  "SQL position {n}": [
+    "SQL 位置 {n}",
+    "SQL の位置 {n}"
+  ],
+  "SQL Terminal": [
+    "SQL 终端",
+    "SQL ターミナル"
+  ],
+  "SQL terminal command": [
+    "SQL 终端命令",
+    "SQL ターミナルのコマンド"
+  ],
+  "SSL mode": [
+    "SSL 模式",
+    "SSL モード"
+  ],
+  "stored bytes": [
+    "存储字节数",
+    "保存バイト数"
+  ],
+  "Studio Guide": [
+    "Studio 指南",
+    "Studio ガイド"
+  ],
+  "Switch Theme": [
+    "切换主题",
+    "テーマを切り替え"
+  ],
+  "System credential storage is unavailable.": [
+    "系统凭据库不可用。",
+    "システムの資格情報ストアを利用できません。"
+  ],
+  "Tables": [
+    "表",
+    "テーブル"
+  ],
+  "Terminal": [
+    "终端",
+    "ターミナル"
+  ],
+  "Test connection": [
+    "测试连接",
+    "接続テスト"
+  ],
+  "The server returned infeasible for this query box.": [
+    "服务端报告此查询范围内无可行解。",
+    "このクエリ範囲に実行可能解がないとサーバーが応答しました。"
+  ],
+  "This SQL may change database contents, schema, or session state. Review it before running.": [
+    "这段 SQL 可能更改数据库内容、结构或会话状态。请确认后执行。",
+    "この SQL はデータベースの内容・構造・セッション状態を変更する可能性があります。内容を確認してから実行してください。"
+  ],
+  "TLS certificates": [
+    "TLS 证书",
+    "TLS 証明書"
+  ],
+  "to": [
+    "终点",
+    "終点"
+  ],
+  "To": [
+    "终点",
+    "終点"
+  ],
+  "Toggle explorer": [
+    "显示或隐藏数据库资源管理器",
+    "エクスプローラーの表示切替"
+  ],
+  "Toggle Explorer": [
+    "显示或隐藏资源管理器",
+    "エクスプローラーの表示切替"
+  ],
+  "Toggle inspector": [
+    "显示或隐藏属性检查器",
+    "インスペクターの表示切替"
+  ],
+  "Toggle Inspector": [
+    "显示或隐藏检查器",
+    "インスペクターの表示切替"
+  ],
+  "Toggle output": [
+    "显示或隐藏输出",
+    "出力の表示切替"
+  ],
+  "Toggle Output": [
+    "显示或隐藏输出",
+    "出力の表示切替"
+  ],
+  "Tools": [
+    "工具",
+    "ツール"
+  ],
+  "Topology": [
+    "拓扑",
+    "トポロジー"
+  ],
+  "transaction": [
+    "事务状态",
+    "トランザクション状態"
+  ],
+  "Transaction failed": [
+    "事务失败",
+    "トランザクション失敗"
+  ],
+  "Transaction Log": [
+    "事务日志",
+    "トランザクションログ"
+  ],
+  "Transaction Monitor": [
+    "事务监视器",
+    "トランザクションモニター"
+  ],
+  "Trusted head": [
+    "可信头",
+    "信頼済みヘッド"
+  ],
+  "Trusted model ID": [
+    "可信模型 ID",
+    "信頼済みモデル ID"
+  ],
+  "Trusted retained history": [
+    "可信的保留历史",
+    "信頼済みの保持履歴"
+  ],
+  "trusted root": [
+    "可信根",
+    "信頼済みルート"
+  ],
+  "Trusted signer": [
+    "可信签名者",
+    "信頼済み署名者"
+  ],
+  "Trusted signer (optional)": [
+    "可信签名者（可选）",
+    "信頼済み署名者（任意）"
+  ],
+  "type": [
+    "类型",
+    "種別"
+  ],
+  "Unavailable": [
+    "不可用",
+    "利用不可"
+  ],
+  "Undo": [
+    "撤销",
+    "元に戻す"
+  ],
+  "upper": [
+    "上限",
+    "上限"
+  ],
+  "Upper rank": [
+    "序位上限",
+    "ランク上限"
+  ],
+  "Use a head, retained boundary and signer obtained independently of the server. A pin explicitly records your trust choice.": [
+    "请使用独立于服务器获取的可信头、保留边界和签名者。固定根表示确认信任此值。",
+    "サーバーとは独立した信頼元からヘッド・保持境界・署名者を取得してください。固定したルートは信頼済みとして記録されます。"
+  ],
+  "Use Explain or Explain Analyze to retrieve a server plan.": [
+    "使用执行计划或 EXPLAIN ANALYZE 获取服务端计划。",
+    "実行計画または EXPLAIN ANALYZE からサーバーの計画を取得します。"
+  ],
+  "Use selected as first": [
+    "用所选版本作为第一项",
+    "選択項目を比較元に設定"
+  ],
+  "user": [
+    "用户",
+    "ユーザー"
+  ],
+  "User": [
+    "用户",
+    "ユーザー"
+  ],
+  "Validate signed checkpoint": [
+    "验证签名检查点",
+    "署名済みチェックポイントを検証"
+  ],
+  "Variable": [
+    "变量",
+    "変数"
+  ],
+  "variables ·": [
+    "个变量 ·",
+    "個の変数 ·"
+  ],
+  "verification": [
+    "认证状态",
+    "検証状態"
+  ],
+  "Verification": [
+    "认证",
+    "検証"
+  ],
+  "Verified after signed checkpoint": [
+    "已认证签名检查点后的历史",
+    "署名済みチェックポイント以降を検証済み"
+  ],
+  "Verify": [
+    "认证",
+    "検証"
+  ],
+  "Verify a result or audit retained history to see its status.": [
+    "验证查询结果或审计保留历史后查看状态。",
+    "結果を検証するか、保持履歴を監査すると状態が表示されます。"
+  ],
+  "Verify certificate": [
+    "验证证书",
+    "証明を検証"
+  ],
+  "Verify certificate and host": [
+    "验证证书及主机名",
+    "証明書とホスト名を検証"
+  ],
+  "Verify selected version": [
+    "认证所选版本",
+    "選択したバージョンを検証"
+  ],
+  "Verify version": [
+    "认证版本",
+    "バージョンを検証"
+  ],
+  "version": [
+    "版本",
+    "バージョン"
+  ],
+  "Version": [
+    "版本",
+    "バージョン"
+  ],
+  "Version History": [
+    "版本历史",
+    "バージョン履歴"
+  ],
+  "Version or root prefix": [
+    "版本号或根前缀",
+    "バージョン番号またはルートの接頭辞"
+  ],
+  "version root": [
+    "版本根",
+    "バージョンルート"
+  ],
+  "versions": [
+    "版本数",
+    "バージョン数"
+  ],
+  "View": [
+    "视图",
+    "表示"
+  ],
+  "Views": [
+    "视图",
+    "ビュー"
+  ],
+  "weight": [
+    "权重",
+    "重み"
+  ],
+  "Weight": [
+    "权重",
+    "重み"
+  ],
+  "witness": [
+    "见证",
+    "証人"
+  ],
+  "Workspace": [
+    "工作区",
+    "ワークスペース"
+  ],
+  "Workspace tabs": [
+    "工作区标签页",
+    "ワークスペースのタブ"
+  ],
+  "Zoom In": [
+    "放大",
+    "拡大"
+  ],
+  "Zoom Out": [
+    "缩小",
+    "縮小"
+  ],
+  "model address": [
+    "模型地址",
+    "モデルアドレス"
+  ],
+  "cost address": [
+    "代价地址",
+    "コストアドレス"
+  ],
+  "bundle address": [
+    "查询包地址",
+    "バンドルアドレス"
+  ],
+  "anchor address": [
+    "锚点地址",
+    "アンカーアドレス"
+  ],
+  "Connected": [
+    "已连接",
+    "接続済み"
+  ],
+  "v": [
+    "v",
+    "v"
+  ],
+  "ms": [
+    "ms",
+    "ms"
+  ],
+  "PhyDB Explorer": [
+    "PhyDB 资源管理器",
+    "PhyDB エクスプローラー"
+  ],
+  "PhyDB connections": [
+    "PhyDB 连接",
+    "PhyDB 接続"
+  ],
+  "Add PhyDB connection": [
+    "添加 PhyDB 连接",
+    "PhyDB 接続を追加"
+  ],
+  "Connect PhyDB": [
+    "连接 PhyDB",
+    "PhyDB に接続"
+  ],
+  "Local PhyDB": [
+    "本机 PhyDB",
+    "ローカル PhyDB"
+  ],
+  "Connected to PhyDB {version} as {user}": [
+    "已连接 PhyDB {version}，用户 {user}",
+    "PhyDB {version} に {user} として接続しました"
+  ],
+  "Connected to {database} · PhyDB {version}": [
+    "已连接 {database} · PhyDB {version}",
+    "{database} に接続済み · PhyDB {version}"
+  ],
+  "Connect to PhyDB first": [
+    "请先连接 PhyDB",
+    "先に PhyDB に接続してください"
+  ],
+  "A PhyDB connection is already being tested": [
+    "正在检查另一条 PhyDB 连接",
+    "別の PhyDB 接続を確認中です"
+  ],
+  "The server will run the underlying statement. It can write data or acquire locks.": [
+    "服务端将执行原语句，可能写入数据或取得锁。",
+    "サーバーは元のステートメントを実行します。データの書き込みやロックの取得が発生することがあります。"
+  ],
+  "Read server statistics": [
+    "读取服务端统计",
+    "サーバーの統計を読み込む"
+  ],
+  "PhyDB session": [
+    "PhyDB 会话",
+    "PhyDB セッション"
+  ],
+  "Connect to the PhyDB instance using its host, port and database name. For remote TLS, use verify-full and the server CA.": [
+    "填写 PhyDB 实例的主机、端口和数据库名称。远程 TLS 请选择完整校验并加载服务端 CA。",
+    "PhyDB インスタンスのホスト・ポート・データベース名を指定します。リモート TLS には完全検証とサーバー CA を使用してください。"
+  ],
+  "Current server statistics and lock state": [
+    "服务端实时统计与锁状态",
+    "サーバーの現在の統計とロック状態"
+  ],
+  "Refresh the monitor to load the available server statistics.": [
+    "刷新后查看可访问的服务端统计。",
+    "更新すると、参照できるサーバー統計が表示されます。"
+  ],
+  "PhyDB exact solver": [
+    "PhyDB 精确求解器",
+    "PhyDB の厳密ソルバー"
+  ],
+  "Connect to PhyDB to browse evidence and audit version history.": [
+    "连接 PhyDB 后，可浏览证据并审计版本历史。",
+    "PhyDB に接続すると、証拠の参照とバージョン履歴の監査を行えます。"
+  ],
+  "Model draft actions": [
+    "模型草稿操作",
+    "モデル下書きの操作"
+  ],
+  "Delete local draft": [
+    "删除本地草稿",
+    "ローカル下書きを削除"
+  ],
+  "Delete model draft?": [
+    "删除模型草稿？",
+    "モデルの下書きを削除しますか？"
+  ],
+  "Remove the local editing draft “{name}” from this workspace?": [
+    "从当前工作区删除本地草稿「{name}」？",
+    "このワークスペースから下書き「{name}」を削除しますか？"
+  ],
+  "Delete draft": [
+    "删除草稿",
+    "下書きを削除"
+  ],
+  "Data": [
+    "数据",
+    "データ"
+  ],
+  "Columns": [
+    "字段",
+    "列"
+  ],
+  "Indexes": [
+    "索引",
+    "インデックス"
+  ],
+  "Definition": [
+    "定义",
+    "定義"
+  ],
+  "Database object": [
+    "数据库对象",
+    "データベースオブジェクト"
+  ],
+  "Database object actions": [
+    "数据库对象操作",
+    "データベースオブジェクトの操作"
+  ],
+  "Open data": [
+    "打开数据",
+    "データを開く"
+  ],
+  "Inspect columns": [
+    "查看字段",
+    "列を確認"
+  ],
+  "Open SELECT in editor": [
+    "在编辑器打开 SELECT",
+    "エディターで SELECT を開く"
+  ],
+  "New schema": [
+    "新建模式",
+    "スキーマを新規作成"
+  ],
+  "New table": [
+    "新建表",
+    "テーブルを新規作成"
+  ],
+  "Add column": [
+    "添加字段",
+    "列を追加"
+  ],
+  "Remove column": [
+    "移除字段",
+    "列を削除"
+  ],
+  "Table name": [
+    "表名",
+    "テーブル名"
+  ],
+  "Table sections": [
+    "数据表标签",
+    "テーブルのタブ"
+  ],
+  "Column": [
+    "字段",
+    "列"
+  ],
+  "Column name": [
+    "字段名称",
+    "列名"
+  ],
+  "Column {n} name": [
+    "第 {n} 个字段名称",
+    "列 {n} の名前"
+  ],
+  "Column {n} type": [
+    "第 {n} 个字段类型",
+    "列 {n} の型"
+  ],
+  "Name": [
+    "名称",
+    "名前"
+  ],
+  "Schema": [
+    "模式",
+    "スキーマ"
+  ],
+  "Type": [
+    "类型",
+    "型"
+  ],
+  "Required": [
+    "非空",
+    "必須"
+  ],
+  "Primary key": [
+    "主键",
+    "主キー"
+  ],
+  "Default value": [
+    "默认值",
+    "既定値"
+  ],
+  "Comment": [
+    "备注",
+    "コメント"
+  ],
+  "Unique": [
+    "唯一",
+    "一意"
+  ],
+  "Preview SQL": [
+    "预览 SQL",
+    "SQL をプレビュー"
+  ],
+  "Preview DDL": [
+    "预览建表语句",
+    "DDL をプレビュー"
+  ],
+  "Open in SQL editor": [
+    "在 SQL 编辑器打开",
+    "SQL エディターで開く"
+  ],
+  "Apply table design": [
+    "应用表结构",
+    "テーブル設計を適用"
+  ],
+  "Apply": [
+    "应用",
+    "適用"
+  ],
+  "Refresh table": [
+    "刷新表",
+    "テーブルを更新"
+  ],
+  "Read table rows": [
+    "读取表数据",
+    "行を読み込む"
+  ],
+  "Insert row": [
+    "新增行",
+    "行を追加"
+  ],
+  "Edit row": [
+    "编辑行",
+    "行を編集"
+  ],
+  "Save row": [
+    "保存行",
+    "行を保存"
+  ],
+  "Save table row": [
+    "保存表数据",
+    "テーブルの行を保存"
+  ],
+  "Delete row": [
+    "删除行",
+    "行を削除"
+  ],
+  "Delete table row": [
+    "删除表数据",
+    "テーブルの行を削除"
+  ],
+  "Delete this row?": [
+    "删除这一行？",
+    "この行を削除しますか？"
+  ],
+  "Row saved": [
+    "已保存",
+    "行を保存しました"
+  ],
+  "Row deleted": [
+    "已删除",
+    "行を削除しました"
+  ],
+  "Default": [
+    "默认值",
+    "既定値"
+  ],
+  "Value": [
+    "输入值",
+    "値"
+  ],
+  "Value mode for {name}": [
+    "{name} 的取值方式",
+    "{name} の値の指定方法"
+  ],
+  "Filter": [
+    "筛选",
+    "絞り込み"
+  ],
+  "Filter column": [
+    "筛选字段",
+    "絞り込み列"
+  ],
+  "Filter operator": [
+    "筛选条件",
+    "絞り込み演算子"
+  ],
+  "Filter value": [
+    "筛选值",
+    "絞り込み値"
+  ],
+  "All rows": [
+    "全部行",
+    "すべての行"
+  ],
+  "Equals": [
+    "等于",
+    "等しい"
+  ],
+  "Contains": [
+    "包含",
+    "含む"
+  ],
+  "Is NULL": [
+    "为 NULL",
+    "NULL"
+  ],
+  "Sort": [
+    "排序",
+    "並べ替え"
+  ],
+  "Sort column": [
+    "排序字段",
+    "並べ替え列"
+  ],
+  "Sort direction": [
+    "排序方向",
+    "並べ替え順序"
+  ],
+  "Default order": [
+    "默认顺序",
+    "既定の順序"
+  ],
+  "Ascending": [
+    "升序",
+    "昇順"
+  ],
+  "Descending": [
+    "降序",
+    "降順"
+  ],
+  "Clear filter": [
+    "清除筛选与排序",
+    "絞り込みと並べ替えを解除"
+  ],
+  "Rows per page": [
+    "每页行数",
+    "ページごとの行数"
+  ],
+  "No rows": [
+    "没有数据",
+    "行がありません"
+  ],
+  "No indexes.": [
+    "没有索引。",
+    "インデックスがありません。"
+  ],
+  "No constraints.": [
+    "没有约束。",
+    "制約がありません。"
+  ],
+  "Table rows are not loaded.": [
+    "尚未读取表数据。",
+    "テーブル行を読み込んでいません。"
+  ],
+  "Add a primary key to edit or delete existing rows.": [
+    "编辑或删除已有行需要主键。",
+    "既存行の編集や削除には主キーが必要です。"
+  ],
+  "Connect to the PhyDB profile that owns this tab.": [
+    "请连接此标签页所属的 PhyDB 配置。",
+    "このタブが属する PhyDB に接続してください。"
+  ],
+  "CSV files": [
+    "CSV 文件",
+    "CSV ファイル"
+  ],
+  "Import CSV": [
+    "导入 CSV",
+    "CSV をインポート"
+  ],
+  "Preview CSV": [
+    "预览 CSV",
+    "CSV をプレビュー"
+  ],
+  "Import rows": [
+    "导入数据",
+    "行をインポート"
+  ],
+  "Imported {n} rows": [
+    "已导入 {n} 行",
+    "{n} 行をインポートしました"
+  ],
+  "Export filtered CSV": [
+    "导出筛选结果 CSV",
+    "絞り込み結果を CSV に出力"
+  ],
+  "CSV files are limited to 5 MB.": [
+    "CSV 文件上限为 5 MB。",
+    "CSV ファイルは 5 MB までです。"
+  ],
+  "CSV imports are limited to 10,000 rows.": [
+    "CSV 导入上限为 10,000 行。",
+    "CSV は 10,000 行までインポートできます。"
+  ],
+  "CSV requires a header row with distinct column names.": [
+    "CSV 第一行须为唯一的字段名。",
+    "CSV のヘッダー行の列名は重複できません。"
+  ],
+  "This CSV has no data rows.": [
+    "CSV 中没有数据行。",
+    "CSV にデータ行がありません。"
+  ],
+  "The row changed or was removed. Refresh the table before editing it again.": [
+    "该行已被修改或删除。刷新表后再编辑。",
+    "行が変更または削除されました。テーブルを更新してください。"
+  ],
+  "The table definition changed. Refresh before saving.": [
+    "表的定义已变化，请先刷新。",
+    "テーブルの定義が変更されました。先に更新してください。"
+  ],
+  "Use distinct field names and select a supported type.": [
+    "请使用不同的字段名称，并选择支持的数据类型。",
+    "フィールド名を重複させず、対応するデータ型を選んでください。"
+  ],
+  "The export exceeds 20,000 rows. Apply a filter and try again.": [
+    "导出结果超过 20,000 行，请缩小筛选范围。",
+    "20,000 行を超えています。範囲を絞ってやり直してください。"
+  ],
+  "This schema is read-only in the table editor.": [
+    "该模式在表编辑器中是只读的。",
+    "このスキーマはテーブルエディターでは読み取り専用です。"
+  ],
+  "Backup database": [
+    "备份业务表和模式",
+    "業務テーブルとスキーマをバックアップ"
+  ],
+  "Restore archive": [
+    "还原归档",
+    "アーカイブを復元"
+  ],
+  "Database archive": [
+    "数据库归档",
+    "データベースアーカイブ"
+  ],
+  "Database archive saved": [
+    "数据库归档已保存",
+    "データベースアーカイブを保存しました"
+  ],
+  "Archive restored": [
+    "归档已还原",
+    "アーカイブを復元しました"
+  ],
+  "Restore a trusted archive into the connected database?": [
+    "将可信归档还原到当前连接的数据库？",
+    "信頼できるアーカイブを接続先へ復元しますか？"
+  ],
+  "Install the database backup tools and add them to PATH.": [
+    "请安装数据库备份工具并加入 PATH。",
+    "バックアップツールをインストールして PATH に追加してください。"
+  ],
+  "Archive operation canceled.": [
+    "已取消归档操作。",
+    "アーカイブ操作を中止しました。"
+  ],
+  "Commit or roll back before working with archives.": [
+    "请先提交或回滚当前事务。",
+    "先に現在のトランザクションをコミットまたはロールバックしてください。"
+  ],
+  "All business schemas": [
+    "全部业务模式",
+    "すべての業務スキーマ"
+  ],
+  "All files": [
+    "所有文件",
+    "すべてのファイル"
+  ],
+  "An archive operation is already running.": [
+    "正在执行另一项归档操作。",
+    "別のアーカイブ操作を実行中です。"
+  ],
+  "Archive actions": [
+    "归档操作",
+    "アーカイブ操作"
+  ],
+  "Archive contents": [
+    "归档目录",
+    "アーカイブの内容"
+  ],
+  "Back up this table": [
+    "备份此表",
+    "このテーブルをバックアップ"
+  ],
+  "Backup and restore": [
+    "备份与还原",
+    "バックアップと復元"
+  ],
+  "Backup format": [
+    "备份格式",
+    "バックアップ形式"
+  ],
+  "Backup saved to {path}": [
+    "备份已保存至 {path}",
+    "バックアップを {path} に保存しました"
+  ],
+  "Backup scope": [
+    "备份范围",
+    "バックアップ範囲"
+  ],
+  "Backup tools": [
+    "备份工具",
+    "バックアップツール"
+  ],
+  "Browse tables or run SQL": [
+    "浏览表或执行 SQL",
+    "テーブルの参照と SQL の実行"
+  ],
+  "Business backups exclude the PhyDB evidence store. For a scoped backup, referenced objects may be needed on the target.": [
+    "业务备份的范围为业务对象。还原单个模式或表时，目标库可能需要已有依赖对象。",
+    "業務バックアップの対象は業務オブジェクトです。特定のスキーマやテーブルを復元する場合、参照先が必要なことがあります。"
+  ],
+  "Check backup tools": [
+    "检查备份工具",
+    "バックアップツールを確認"
+  ],
+  "Checking backup tools…": [
+    "正在检查备份工具…",
+    "バックアップツールを確認中…"
+  ],
+  "Choose 1 to 32 distinct index columns.": [
+    "请选择 1 到 32 个不同的索引列。",
+    "異なるインデックス列を 1～32 個選択してください。"
+  ],
+  "Choose a business schema or table.": [
+    "请选择业务模式或表。",
+    "業務スキーマまたはテーブルを選択してください。"
+  ],
+  "Choose a valid archive content mode.": [
+    "请选择有效的归档内容选项。",
+    "有効なアーカイブ内容を選択してください。"
+  ],
+  "Choose a valid backup format and scope.": [
+    "请选择有效的备份格式和范围。",
+    "有効なバックアップ形式と範囲を選択してください。"
+  ],
+  "Choose an existing schema or table.": [
+    "请选择已有的模式或表。",
+    "既存のスキーマまたはテーブルを選択してください。"
+  ],
+  "Choose tools folder": [
+    "选择工具目录",
+    "ツールのフォルダーを選択"
+  ],
+  "Close tab": [
+    "关闭标签页",
+    "タブを閉じる"
+  ],
+  "Compressed archive (.dump)": [
+    "压缩归档（.dump）",
+    "圧縮アーカイブ（.dump）"
+  ],
+  "Connect to a PhyDB instance": [
+    "连接 PhyDB 实例",
+    "PhyDB インスタンスに接続"
+  ],
+  "Connected to {database}": [
+    "已连接到 {database}",
+    "{database} に接続済み"
+  ],
+  "Connection actions": [
+    "连接操作",
+    "接続操作"
+  ],
+  "Contents": [
+    "内容",
+    "内容"
+  ],
+  "Copy cell": [
+    "复制单元格",
+    "セルをコピー"
+  ],
+  "Copy qualified name": [
+    "复制完整对象名",
+    "修飾名をコピー"
+  ],
+  "Copy row": [
+    "复制整行",
+    "行をコピー"
+  ],
+  "Create a backup of a database, schema, or table and inspect an archive before restoring.": [
+    "按库、模式或表备份，在还原前查看归档内容。",
+    "データベース、スキーマ、テーブル単位でバックアップし、復元前に内容を確認します。"
+  ],
+  "Create backup": [
+    "创建备份",
+    "バックアップを作成"
+  ],
+  "Data only": [
+    "仅数据",
+    "データのみ"
+  ],
+  "Data row actions": [
+    "数据行操作",
+    "データ行の操作"
+  ],
+  "Duplicate draft": [
+    "复制草稿",
+    "下書きを複製"
+  ],
+  "Edit connection": [
+    "编辑连接",
+    "接続を編集"
+  ],
+  "Enter the host, port, database, and account supplied for your PhyDB instance.": [
+    "填写 PhyDB 实例的地址、端口、数据库和账号。",
+    "PhyDB インスタンスのホスト、ポート、データベース名とアカウントを入力します。"
+  ],
+  "Expand the connected database and a schema in the Explorer. Open a table to view rows, columns, and indexes.": [
+    "在资源管理器中展开数据库和模式，打开表查看数据、列和索引。",
+    "エクスプローラーでデータベースとスキーマを展開し、テーブルの行、列、インデックスを確認します。"
+  ],
+  "Export table CSV": [
+    "导出表为 CSV",
+    "テーブルを CSV で出力"
+  ],
+  "Index columns (select in key order)": [
+    "索引列（按键顺序选择）",
+    "インデックス列（キー順で選択）"
+  ],
+  "Index name": [
+    "索引名称",
+    "インデックス名"
+  ],
+  "Inspect backup": [
+    "查看备份内容",
+    "バックアップの内容を確認"
+  ],
+  "New index": [
+    "新建索引",
+    "インデックスを作成"
+  ],
+  "New table name": [
+    "新表名",
+    "新しいテーブル名"
+  ],
+  "No backups created in this workspace yet.": [
+    "此工作区还没有备份记录。",
+    "このワークスペースにはまだバックアップがありません。"
+  ],
+  "One schema": [
+    "单个模式",
+    "単一スキーマ"
+  ],
+  "One table": [
+    "单张表",
+    "単一テーブル"
+  ],
+  "Open a practice query": [
+    "打开练习查询",
+    "練習用クエリを開く"
+  ],
+  "Open a trusted archive to review its contents before changing the connected database.": [
+    "打开可信的备份归档，查看内容后再还原到当前连接的数据库。",
+    "信頼できるアーカイブを開き、内容を確認してから接続中のデータベースに復元します。"
+  ],
+  "Open actions": [
+    "打开操作菜单",
+    "操作メニューを開く"
+  ],
+  "Open backup archive": [
+    "打开备份归档",
+    "バックアップを開く"
+  ],
+  "Open the SQL script in the editor to review it. Use a compressed archive for guided restore.": [
+    "SQL 脚本可在编辑器中查看。通过本页面还原时，请选择压缩归档。",
+    "SQL スクリプトはエディターで確認できます。この画面で復元するには圧縮アーカイブを選択します。"
+  ],
+  "Open the sample, connect to PhyDB, and choose Execute. Review the witness, then verify the certificate.": [
+    "打开示例并连接 PhyDB 后点击「执行」，查看解并验证证书。",
+    "サンプルを開いて接続したら「実行」を選び、求解結果と証明書を確認します。"
+  ],
+  "Protect your business data": [
+    "备份业务数据",
+    "業務データを保護"
+  ],
+  "Quick start": [
+    "快速入门",
+    "クイックスタート"
+  ],
+  "Readable": [
+    "可读取",
+    "読み取り可"
+  ],
+  "Recent backups": [
+    "最近备份",
+    "最近のバックアップ"
+  ],
+  "Remove connection profile": [
+    "移除连接配置",
+    "接続プロファイルを削除"
+  ],
+  "Remove profile": [
+    "移除配置",
+    "プロファイルを削除"
+  ],
+  "Remove the local connection profile “{name}”?": [
+    "移除本地连接配置「{name}」？",
+    "ローカル接続プロファイル「{name}」を削除しますか？"
+  ],
+  "Rename table": [
+    "重命名表",
+    "テーブル名を変更"
+  ],
+  "Restore and verify": [
+    "还原与校验",
+    "復元と確認"
+  ],
+  "Restore runs as one transaction. Existing objects are kept, and conflicts roll back the restore.": [
+    "还原在一个事务中执行，保留现有对象。发生冲突时，整次还原会回滚。",
+    "復元は単一トランザクションで実行します。既存のオブジェクトを保持し、競合時は復元をロールバックします。"
+  ],
+  "Right-click a model to save a JSON file, or right-click an SQL tab to save its script. Right-click table data to copy or export it.": [
+    "右键单击模型可保存 JSON 文件，右键单击 SQL 标签可保存脚本，右键单击表数据可复制或导出。",
+    "モデルを右クリックして JSON、SQL タブを右クリックしてスクリプトを保存します。テーブルの行は右クリックでコピーまたは出力できます。"
+  ],
+  "SQL editor actions": [
+    "SQL 编辑器操作",
+    "SQL エディター操作"
+  ],
+  "SQL script": [
+    "SQL 脚本",
+    "SQL スクリプト"
+  ],
+  "SQL script (.sql)": [
+    "SQL 脚本（.sql）",
+    "SQL スクリプト（.sql）"
+  ],
+  "Save SQL file": [
+    "保存 SQL 文件",
+    "SQL ファイルを保存"
+  ],
+  "Save backup…": [
+    "保存备份…",
+    "バックアップを保存…"
+  ],
+  "Save model file": [
+    "保存模型文件",
+    "モデルファイルを保存"
+  ],
+  "Save results as CSV": [
+    "将结果保存为 CSV",
+    "結果を CSV で保存"
+  ],
+  "Save results as JSON": [
+    "将结果保存为 JSON",
+    "結果を JSON で保存"
+  ],
+  "Save your work": [
+    "保存文件",
+    "作業を保存"
+  ],
+  "Select a backup archive file.": [
+    "请选择一个备份归档。",
+    "バックアップアーカイブを選択してください。"
+  ],
+  "Select a custom database archive (.dump).": [
+    "请选择自定义数据库归档（.dump）。",
+    "カスタム形式のアーカイブ（.dump）を選択してください。"
+  ],
+  "Select a folder containing pg_dump and pg_restore 18 or later.": [
+    "请选择包含 pg_dump 和 pg_restore 的目录，版本需为 18 或更高。",
+    "pg_dump と pg_restore 18 以降が入ったフォルダーを選択してください。"
+  ],
+  "Structure and data": [
+    "结构和数据",
+    "構造とデータ"
+  ],
+  "Structure only": [
+    "仅结构",
+    "構造のみ"
+  ],
+  "The archive changed. Open it again before continuing.": [
+    "归档文件已更改，请重新打开。",
+    "アーカイブが変更されました。開き直してください。"
+  ],
+  "The archive tool returned an empty file.": [
+    "备份工具生成了空文件。",
+    "バックアップツールが空ファイルを生成しました。"
+  ],
+  "The archive was read successfully.": [
+    "归档读取校验通过。",
+    "アーカイブの読み取りに成功しました。"
+  ],
+  "The clipboard selection exceeds 4 MB.": [
+    "剪贴板文本超过 4 MB。",
+    "クリップボードのテキストが 4 MB を超えています。"
+  ],
+  "Try a physical model": [
+    "试用物理模型",
+    "物理モデルを試す"
+  ],
+  "Unique index": [
+    "唯一索引",
+    "一意インデックス"
+  ],
+  "Verify archive readability": [
+    "校验归档可读性",
+    "読み取りを確認"
+  ],
+  "Workspace tab actions": [
+    "标签页操作",
+    "タブ操作"
+  ],
+  "{name} copy": [
+    "{name} 副本",
+    "{name} のコピー"
+  ],
+  "{n} archive entries": [
+    "{n} 项归档内容",
+    "アーカイブ項目 {n} 件"
+  ],
+  "A primary key is required.": [
+    "此操作需要主键。",
+    "主キーが必要です。"
+  ],
+  "Activate tab": [
+    "切换到此标签页",
+    "このタブを表示"
+  ],
+  "All recent files": [
+    "查看全部最近文件",
+    "最近のファイルをすべて表示"
+  ],
+  "Base box only · no server certificate": [
+    "仅基础范围 · 无服务端证书",
+    "基本範囲のみ · サーバー証明書なし"
+  ],
+  "Beam exercise": [
+    "波束配置练习",
+    "ビーム設定の練習"
+  ],
+  "Close": [
+    "关闭",
+    "閉じる"
+  ],
+  "Close modified drafts?": [
+    "关闭尚未保存的草稿？",
+    "未保存の下書きを閉じますか？"
+  ],
+  "Changes are not saved to disk. You can reopen up to 20 tabs until you exit Studio.": [
+    "修改尚未写入文件。退出软件前可恢复最近关闭的 20 个标签页。",
+    "変更はファイルに保存されていません。終了するまで直近の20タブを復元できます。"
+  ],
+  "Close other tabs": [
+    "关闭其他未固定标签页",
+    "他の未固定タブを閉じる"
+  ],
+  "Close tabs to the right": [
+    "关闭右侧未固定标签页",
+    "右側の未固定タブを閉じる"
+  ],
+  "Copied": [
+    "已复制",
+    "コピーしました"
+  ],
+  "Copy column name": [
+    "复制列名",
+    "列名をコピー"
+  ],
+  "Copy column names": [
+    "复制全部列名",
+    "すべての列名をコピー"
+  ],
+  "Copy connection address": [
+    "复制连接地址",
+    "接続先をコピー"
+  ],
+  "Copy file path": [
+    "复制文件路径",
+    "ファイルのパスをコピー"
+  ],
+  "Copy loaded column": [
+    "复制当前列已加载的数据",
+    "読み込み済みの列をコピー"
+  ],
+  "Copy loaded rows as CSV": [
+    "复制已加载的行为 CSV",
+    "読み込み済みの行をCSVでコピー"
+  ],
+  "Copy model ID": [
+    "复制模型 ID",
+    "モデルIDをコピー"
+  ],
+  "Copy model JSON": [
+    "复制模型 JSON",
+    "モデルのJSONをコピー"
+  ],
+  "Copy SQL": [
+    "复制 SQL 全文",
+    "SQL全文をコピー"
+  ],
+  "Copy name": [
+    "复制名称",
+    "名前をコピー"
+  ],
+  "Copy row as JSON": [
+    "复制当前行为 JSON",
+    "行をJSONでコピー"
+  ],
+  "Copy row with headers": [
+    "复制当前行及列名",
+    "ヘッダー付きで行をコピー"
+  ],
+  "Copy signature": [
+    "复制函数签名",
+    "関数シグネチャをコピー"
+  ],
+  "Copy version": [
+    "复制版本号",
+    "バージョンをコピー"
+  ],
+  "Copy version root": [
+    "复制版本根",
+    "バージョンルートをコピー"
+  ],
+  "Count rows in editor": [
+    "生成行数统计 SQL",
+    "行数を集計するSQLを作成"
+  ],
+  "Draft name": [
+    "草稿名称",
+    "下書き名"
+  ],
+  "Feasible assignments": [
+    "可行组合",
+    "実行可能な組み合わせ"
+  ],
+  "Find and replace": [
+    "查找与替换",
+    "検索と置換"
+  ],
+  "Find command": [
+    "查找命令",
+    "コマンドを検索"
+  ],
+  "First time here? Start without a server.": [
+    "初次使用？先做一次离线练习",
+    "初めての方はオフラインで練習"
+  ],
+  "Go to line": [
+    "跳转到行",
+    "行に移動"
+  ],
+  "Index usage": [
+    "查看索引使用情况",
+    "インデックス使用状況"
+  ],
+  "Inspect function": [
+    "查看函数属性",
+    "関数のプロパティ"
+  ],
+  "Installed extensions": [
+    "已安装的扩展",
+    "インストール済みの拡張"
+  ],
+  "Largest tables": [
+    "按占用空间排列数据表",
+    "容量の大きいテーブル"
+  ],
+  "List business tables": [
+    "列出业务表",
+    "業務テーブルの一覧"
+  ],
+  "Local preview": [
+    "本地试算",
+    "ローカル試算"
+  ],
+  "No feasible assignment": [
+    "没有可行组合",
+    "実行可能な組み合わせがありません"
+  ],
+  "No matching items": [
+    "没有匹配项",
+    "該当する項目はありません"
+  ],
+  "Offline exercise": [
+    "开始离线练习",
+    "オフラインで練習"
+  ],
+  "One of the columns cannot be edited.": [
+    "没有可用于此操作的列。",
+    "操作できる列がありません。"
+  ],
+  "Practice grouping": [
+    "分组统计练习",
+    "グループ集計の練習"
+  ],
+  "Read only": [
+    "只读",
+    "読み取り専用"
+  ],
+  "Recent files": [
+    "最近文件",
+    "最近のファイル"
+  ],
+  "Reload from disk": [
+    "从磁盘重新加载",
+    "ディスクから再読み込み"
+  ],
+  "Reload from disk?": [
+    "从磁盘重新加载？",
+    "ディスクから再読み込みしますか？"
+  ],
+  "This replaces unsaved edits with the file on disk.": [
+    "重新加载将用磁盘上的文件替换未保存的修改。",
+    "未保存の変更はディスク上の内容に置き換わります。"
+  ],
+  "Remove connection profile?": [
+    "移除本地连接配置？",
+    "接続設定を削除しますか？"
+  ],
+  "Remove from recent files": [
+    "从最近文件中移除",
+    "履歴から削除"
+  ],
+  "Rename": [
+    "重命名",
+    "名前を変更"
+  ],
+  "Rename draft": [
+    "重命名草稿",
+    "下書きの名前を変更"
+  ],
+  "Reopen closed tab": [
+    "恢复关闭的标签页",
+    "閉じたタブを再度開く"
+  ],
+  "SQL templates": [
+    "SQL 模板",
+    "SQLテンプレート"
+  ],
+  "Save As…": [
+    "另存为…",
+    "名前を付けて保存…"
+  ],
+  "Saved {name}": [
+    "已保存 {name}",
+    "{name} を保存しました"
+  ],
+  "Search": [
+    "搜索",
+    "検索"
+  ],
+  "Show in folder": [
+    "打开文件所在位置",
+    "フォルダーで表示"
+  ],
+  "Supply a JSON array for $1, $2, … before execution.": [
+    "执行前请在参数框输入 JSON 数组，按顺序对应 $1、$2 等。",
+    "実行前に $1、$2 の順にJSON配列を指定してください。"
+  ],
+  "Switching cost": [
+    "切换代价",
+    "切替コスト"
+  ],
+  "Test the session": [
+    "检查当前连接",
+    "現在の接続を確認"
+  ],
+  "This does not rename a file on disk.": [
+    "仅变更草稿名称，磁盘文件名保持不变。",
+    "ディスク上のファイル名は変わりません。"
+  ],
+  "Type to filter, Enter to open": [
+    "输入关键词筛选，按回车打开",
+    "入力して絞り込み、Enterで開く"
+  ],
+  "Unary cost": [
+    "局部代价",
+    "局所コスト"
+  ],
+  "Unsaved changes": [
+    "有未保存的修改",
+    "未保存の変更"
+  ],
+  "Waiting sessions": [
+    "查看等待中的会话",
+    "待機中のセッション"
+  ],
+  "Reset layout": [
+    "恢复默认布局",
+    "レイアウトを初期化"
+  ],
+  "Pin tab": [
+    "固定标签页",
+    "タブを固定"
+  ],
+  "Unpin tab": [
+    "取消固定",
+    "タブの固定を解除"
+  ],
+  "INSERT template": [
+    "生成 INSERT 模板",
+    "INSERTのひな形を作成"
+  ],
+  "UPDATE by primary key": [
+    "生成按主键更新的 SQL",
+    "主キー指定のUPDATEを作成"
+  ],
+  "SQL scripts": [
+    "SQL 脚本",
+    "SQLスクリプト"
+  ],
+  "SQL draft actions": [
+    "脚本操作",
+    "スクリプト操作"
+  ],
+  "File changed outside Studio. Reload it or use Save As.": [
+    "文件已被其他程序修改。请重新加载或另存为其他文件。",
+    "外部でファイルが変更されました。再読み込みするか、別名で保存してください。"
+  ],
+  "Choose a regular SQL or JSON file under 12 MB.": [
+    "请选择不超过 12 MB 的普通 SQL 或 JSON 文件。",
+    "12 MB以下の通常のSQLまたはJSONファイルを選択してください。"
+  ],
+  "Choose an SQL or JSON file.": [
+    "请选择 SQL 或 JSON 文件。",
+    "SQLまたはJSONファイルを選択してください。"
+  ],
+  "Reopen this file with the file picker.": [
+    "请使用文件选择器重新打开。",
+    "ファイル選択画面から開き直してください。"
+  ],
+  "The extension must match the document type.": [
+    "扩展名应与文件类型一致。",
+    "拡張子がファイルの種類と一致しません。"
+  ],
+  "This file is open in another tab.": [
+    "该文件已在其他标签页打开。",
+    "このファイルは別のタブで開かれています。"
+  ],
+  "Preview limit exceeded. Connect to PhyDB for larger models.": [
+    "模型超过本地试算上限，请连接 PhyDB 执行。",
+    "試算の上限を超えています。PhyDBに接続して実行してください。"
+  ],
+  "Use the host, port, database and account from your server administrator. Test the connection before connecting.": [
+    "填写 PhyDB 服务的主机、端口、数据库和账号。先测试连接，成功后再连接。",
+    "サーバーのホスト、ポート、データベース、アカウントを入力し、接続テストを行います。"
+  ],
+  "After connecting, open the practice query and press Ctrl+Enter. The result should be 1. Expand a schema and right-click a table to inspect data or create SQL.": [
+    "连接后打开练习查询，按 Ctrl+Enter，结果应为 1。展开左侧的模式，右键表名即可查看数据或生成 SQL。",
+    "接続後に練習クエリを開き、Ctrl+Enterで「1」が返ることを確認します。スキーマを展開し、テーブルを右クリックしてデータの表示やSQLの作成を試せます。"
+  ],
+  "Execute the sample on PhyDB, then choose Verify to check the returned certificate. Publish version writes evidence to the server.": [
+    "在 PhyDB 上执行示例，再点「验证」检查返回的证书。「发布版本」会向服务端写入证据。",
+    "PhyDBでサンプルを実行し、検証ボタンで証明書を確認します。バージョンの公開はサーバーに証拠を書き込みます。"
+  ],
+  "Open the six-variable beam exercise. The minimum is 101. Change a cost, then click Local preview to recalculate. Nothing is published.": [
+    "打开六变量波束练习，最小代价为 101。双击一个代价单元格修改数值，再点「本地试算」查看变化。练习不会发布数据。",
+    "6変数のビーム設定を開きます。最小コストは101です。コストを編集し、ローカル試算で再計算します。公開は行いません。"
+  ],
+  "Right-click a draft or use the three dots. Ctrl+S saves to disk. A dot marks changes since the last file save. Closing a tab never deletes the original file.": [
+    "右键草稿或点名称旁的「…」查看操作。Ctrl+S 保存到磁盘。黑点表示有待保存的改动。关闭标签页不会删除原文件。",
+    "下書きを右クリックするか「…」で操作を表示します。Ctrl+Sで保存します。点は未保存の変更です。タブを閉じても元のファイルは残ります。"
+  ],
+  "Column actions": [
+    "列操作",
+    "列の操作"
+  ],
+  "Duplicate row": [
+    "复制为新行",
+    "行を複製"
+  ],
+  "Filter by this value": [
+    "按此值筛选",
+    "この値で絞り込む"
+  ],
+  "Cost actions": [
+    "代价操作",
+    "コストの操作"
+  ],
+  "Copy cost row": [
+    "复制整行代价",
+    "コスト行をコピー"
+  ],
+  "Paste cost row": [
+    "粘贴整行代价",
+    "コスト行を貼り付け"
+  ],
+  "Copy label": [
+    "复制标签值",
+    "ラベルをコピー"
+  ],
+  "Paste one nonnegative integer per cost.": [
+    "请为每个代价粘贴一个非负整数，数量须与目标一致。",
+    "各コストに対して1つずつ非負整数を貼り付けてください。"
+  ],
+  "File on disk": [
+    "磁盘文件",
+    "ディスク上のファイル"
+  ],
+  "Next steps": [
+    "接下来可以做什么",
+    "次の操作"
+  ],
+  "Select a statement and press Ctrl+Enter. Without a selection the entire script runs.": [
+    "选中一条语句后按 Ctrl+Enter 执行。未选中文本时会运行整个脚本。",
+    "文を選択してCtrl+Enterで実行します。選択がない場合はスクリプト全体を実行します。"
+  ],
+  "Edit a cost or right-click to paste a row. Use Local preview to see the minimum for the base box.": [
+    "编辑代价单元格，或右键粘贴整行。点击「本地试算」查看基础范围的最小代价。",
+    "コストを編集するか右クリックで行を貼り付け、ローカル試算で最小コストを確認します。"
+  ],
+  "Right-click a cell to filter, sort, or duplicate a row. Review changes before saving.": [
+    "右键单元格可筛选、排序或复制为新行。保存前请检查修改。",
+    "セルを右クリックして、絞り込み、並べ替え、行の複製ができます。保存前に変更を確認してください。"
+  ],
+  "Right-click an item or press Shift+F10 for its actions.": [
+    "右键左侧的项目，或选中后按 Shift+F10 查看可用操作。",
+    "左の項目を右クリックするか、Shift+F10で操作を表示します。"
+  ],
+  "Browse examples": [
+    "查看 SQL 示例",
+    "SQLの例を表示"
+  ],
+  "All commands": [
+    "全部命令",
+    "すべてのコマンド"
+  ],
+  "Open guide": [
+    "使用指南",
+    "操作ガイド"
+  ],
+  "Disconnect?": [
+    "断开连接？",
+    "接続を切断しますか？"
+  ],
+  "Disconnecting will roll back the open transaction.": [
+    "断开连接将回滚当前未提交的事务。",
+    "切断すると未コミットのトランザクションはロールバックされます。"
+  ],
+  "A model name is required": [
+    "请填写模型名称。",
+    "モデル名を入力してください。"
+  ],
+  "Model JSON has invalid dimensions or non-integer fields": [
+    "模型 JSON 的维度或字段类型无效。",
+    "モデルJSONの次元またはフィールドの型が無効です。"
+  ],
+  "A compatible PhyDB Server 1.0 database is required.": [
+    "请连接兼容 PhyDB Server 1.0 的数据库。",
+    "PhyDB Server 1.0 対応のデータベースに接続してください。"
+  ],
+  "Not initialized": [
+    "待创建",
+    "未初期化"
+  ],
+  "Running": [
+    "运行中",
+    "稼働中"
+  ],
+  "Stopped": [
+    "已停止",
+    "停止中"
+  ],
+  "Status unavailable": [
+    "无法获取状态",
+    "状態不明"
+  ],
+  "Working…": [
+    "处理中…",
+    "処理中…"
+  ],
+  "Choose a local password and keep it safe. Setup creates a private database on this computer.": [
+    "设置并妥善保管本机密码。首次连接会在这台电脑上创建独立的数据库。",
+    "ローカルパスワードを設定し、安全に保管してください。初回接続時にこの端末に専用のデータベースを作成します。"
+  ],
+  "Password (12+ characters)": [
+    "设置密码（至少 12 位）",
+    "パスワード（12 文字以上）"
+  ],
+  "Confirm password": [
+    "确认密码",
+    "パスワードの確認"
+  ],
+  "Passwords do not match.": [
+    "两次密码输入不一致。",
+    "パスワードが一致しません。"
+  ],
+  "Create and connect": [
+    "创建并连接",
+    "作成して接続"
+  ],
+  "Start and connect": [
+    "启动并连接",
+    "起動して接続"
+  ],
+  "Stop server": [
+    "停止服务",
+    "サーバーを停止"
+  ],
+  "Confirm stop": [
+    "确认停止",
+    "停止を確定"
+  ],
+  "Stop all local sessions? Uncommitted changes will roll back.": [
+    "停止所有本机会话？未提交的更改将回滚。",
+    "全ローカルセッションを終了しますか？未確定の変更はロールバックされます。"
+  ],
+  "Check WSL 2 and the default Ubuntu 22.04 distribution.": [
+    "请确认 WSL 2 可用，默认发行版为 Ubuntu 22.04。",
+    "WSL 2 と既定の Ubuntu 22.04 を確認してください。"
+  ],
+  "Use Ubuntu 22.04 x64 with the dependencies listed in README.": [
+    "请使用 Ubuntu 22.04 x64，并检查 README 中列出的依赖。",
+    "Ubuntu 22.04 x64 と README の依存関係を確認してください。"
+  ],
+  "Start with a regular Ubuntu 22.04 x64 account, not root.": [
+    "请用 Ubuntu 22.04 x64 普通用户启动，不能使用 root。",
+    "Ubuntu 22.04 x64 の一般ユーザーで起動してください。"
+  ],
+  "Setup stopped. Check service.log in the local instance directory.": [
+    "安装中断，请检查本机实例目录的 service.log。",
+    "設定を中断しました。service.log を確認してください。"
+  ],
+  "Incomplete setup. Your data was left intact. See the recovery section in README.": [
+    "初始化未完成，已有数据保留。请查看 README 的恢复说明。",
+    "初期化が完了していません。README の復旧方法を参照してください。"
+  ],
+  "Cannot start the service. Check port 55483 and server.log.": [
+    "服务启动失败，请检查端口 55483 和 server.log。",
+    "起動できません。ポート 55483 と server.log を確認してください。"
+  ],
+  "The instance already exists. Refresh its status.": [
+    "实例已存在，请刷新状态。",
+    "既存のインスタンスです。状態を更新してください。"
+  ],
+  "The server package is damaged. Extract a fresh copy.": [
+    "服务包损坏，请重新解压。",
+    "サーバーパッケージを再展開してください。"
+  ],
+  "Local service error. See README.": [
+    "本地服务异常，请查阅 README。",
+    "ローカルサービスのエラーです。README を参照してください。"
+  ],
+  "Use 12 to 128 characters.": [
+    "密码长度为 12 至 128 个字符。",
+    "12～128 文字で入力してください。"
+  ]
+}
