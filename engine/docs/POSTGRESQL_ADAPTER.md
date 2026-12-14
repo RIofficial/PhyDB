@@ -1,4 +1,4 @@
-# Codex integration contract (Stage83 candidate)
+# PostgreSQL adapter contract for Format 83
 
 Keep PostgreSQL's own transaction, MVCC, WAL, memory contexts, error recovery, lock management. Do not embed SQLite database as a second transaction coordinator. Pure entry points `p83_solve`, `p83_check` are separable from `storage83.cpp`; storage code is a reference implementation of canonical formats and invariants, not an already abstracted backend interface.
 

@@ -1,6 +1,6 @@
-# PostgreSQL 总装手册 / Integration gates for Codex
+# PostgreSQL 集成与回归测试
 
-目标：使用已冻结的 PhyDB 数学内核和证据协议，在真正的 PostgreSQL 环境完成扩展，再逐步推进执行节点和优化器融合。不要把 SQLite 文件作为 PostgreSQL 的旁路事务数据库。不要在没有编译验收时宣称完成。所有阶段都要实际保存命令、输出、版本与 commit。
+PhyDB 将物理求解与认证放在扩展中。事务、持久化和并发控制由 PostgreSQL 负责。SQLite 后端仅供参考实现和离线验证使用。以下各阶段记录对应的构建命令、环境、版本和测试输出。
 
 ## Gate 0 — baseline and environment
 
@@ -36,7 +36,7 @@ Acceptance (actual PostgreSQL sessions and subprocesses): simultaneous writers s
 
 ## Gate 4 — planner/executor integration
 
-Only after SQL extension + persistence regression pass, design physical query expression/relation mapping and integrate PostgreSQL planner/executor. First use standard SQL surface. Optional custom scan/plan node only if it represents actual work and measurable benefit; define cost model and EXPLAIN, quals/pushdown semantics, tuple slots, memory context and rescan/parallel/transaction behavior. Do not imply generic relational join semantics from finite-domain optimization. Preserve solver contract. Parser syntax extension only after operator/API stable and user approves. Default deterministic plan; AI model experimental and opt-in. Add optimizer comparison under held-out topology/measurement groups; no training leakage, no using true optimum as cold-start seed. No optimizer override of proof acceptance.
+The default plan is deterministic. The learned optimizer is opt-in. Evaluate its cost estimates on held-out topology and measurement groups. The optimizer cannot change proof acceptance. Planner integration must preserve the solver contract and support rescans, cancellation, and transaction rollback.
 
 ## Gate 5 — benchmark and research deliverable
 
